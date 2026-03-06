@@ -1,0 +1,58 @@
+$header-bg: #ff6b6b;
+$header-text: white;
+$footer-bg: #4a90e2;
+$footer-text: white;
+$font-main: 'Arial', sans-serif;
+
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    display: flex;
+    flex-direction: colum;
+    min-height: 100vh;
+}
+
+header {
+    background: $header-bg;
+    color: $header-text;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+
+nav {
+    margin-bottom: 20px;
+
+    a {
+        color: $header-text;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+     background: $main-bg;
+}
+
+footer {
+    background: $footer-bg;
+    color: $footer-text;
+    padding: 20px;
+    text-align: center;
+
+}
+p, a {
+    margin: 0 5px;
+    color: $footer-text;
+    text-decoration: none;
+
+    &:hover{
+        text-decoration: underline;
+    }
+}
